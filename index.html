@@ -68,7 +68,7 @@
       color: #2c3e50;
     }
 
-    /* Tarjeta Destacada: Novedad */
+    /* Tarjeta Destacada: Novedad Amor Navideño */
     .featured-release {
       background: #ffffff;
       border-radius: 8px;
@@ -161,3 +161,244 @@
       border: 1px solid var(--promo-gold);
       box-shadow: 0 2px 8px rgba(0,0,0,0.5);
       object-fit: cover;
+    }
+
+    .promo-info {
+      flex: 1;
+      text-align: center;
+    }
+
+    @media (min-width: 768px) {
+      .promo-info {
+        text-align: left;
+      }
+    }
+
+    .promo-badge {
+      background: var(--promo-gold);
+      color: #000;
+      font-weight: bold;
+      font-size: 0.8rem;
+      padding: 4px 12px;
+      border-radius: 20px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      display: inline-block;
+      margin-bottom: 0.5rem;
+    }
+
+    .promo-info h3 {
+      color: var(--promo-gold);
+      margin: 0.5rem 0;
+      font-size: 1.6rem;
+      line-height: 1.3;
+    }
+
+    .promo-info p {
+      color: #f0f0f0;
+      margin-bottom: 1rem;
+      font-size: 0.95rem;
+    }
+
+    .promo-features {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1.5rem 0;
+      color: #e0e0e0;
+      font-size: 0.9rem;
+    }
+
+    .promo-features li {
+      margin-bottom: 0.3rem;
+    }
+
+    .btn-combo {
+      display: inline-block;
+      background: var(--promo-gold);
+      color: #000;
+      font-weight: bold;
+      padding: 0.8rem 1.5rem;
+      border-radius: 4px;
+      text-decoration: none;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-combo:hover {
+      background: #e6c200;
+      transform: translateY(-2px);
+    }
+
+    /* Variante Sci-Fi */
+    .promo-card.scifi {
+      background: linear-gradient(135deg, #07192f 0%, #020912 100%);
+      border: 2px solid #00bcd4;
+      box-shadow: 0 4px 15px rgba(0, 188, 212, 0.2);
+    }
+
+    .promo-card.scifi .promo-img {
+      border: 1px solid #00bcd4;
+    }
+
+    .promo-card.scifi .promo-badge {
+      background: #00e5ff;
+      color: #000;
+    }
+
+    .promo-card.scifi h3 {
+      color: #00e5ff;
+    }
+
+    .promo-card.scifi .btn-combo {
+      background: #00e5ff;
+      color: #000;
+    }
+
+    .promo-card.scifi .btn-combo:hover {
+      background: #00b4d8;
+    }
+
+    /* Grid de Libros */
+    .books-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+
+    @media (min-width: 768px) {
+      .books-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .book-card {
+      background: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .book-card-img-container {
+      background-color: #f8f9fa;
+      padding: 1rem 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .book-card img {
+      width: auto;
+      max-width: 100%;
+      height: 380px;
+      object-fit: contain;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .book-info {
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .book-info h3 {
+      margin-top: 0;
+      color: #2c3e50;
+    }
+
+    .book-info p {
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    .buy-section {
+      margin-top: auto;
+      padding-top: 1.5rem;
+      border-top: 1px solid #eee;
+    }
+
+    .buy-section p {
+      font-weight: 600;
+      margin-bottom: 0.8rem;
+      font-size: 0.85rem;
+      color: #7f8c8d;
+      letter-spacing: 1px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .buttons a {
+      flex: 1 1 30%;
+      text-align: center;
+      text-decoration: none;
+      background-color: #34495e;
+      color: #fff;
+      padding: 0.6rem 0.5rem;
+      border-radius: 4px;
+      font-size: 0.85rem;
+      transition: background-color 0.2s ease;
+    }
+
+    .buttons a:hover {
+      background-color: #2c3e50;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      margin-top: 3rem;
+      padding: 2rem 1rem;
+      background-color: #ecf0f1;
+      color: #333;
+      text-align: center;
+    }
+
+    footer a {
+      color: #2980b9;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 0 0.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Raul Robles</h1>
+    <p>Novelas de ciencia ficción, misterio y emociones humanas.</p>
+  </header>
+
+  <div class="container">
+    <section class="about">
+      <h2>Sobre el autor</h2>
+      <p>Raul Robles escribe historias donde la ciencia ficción, el thriller y la reflexión humana se entrelazan. Sus novelas exploran decisiones límite, conflictos morales y el impacto de lo extraordinario en personas comunes.</p>
+    </section>
+
+    <!-- Novedad: Amor Navideño -->
+    <section class="featured-release">
+      <div class="featured-img-container">
+        <img src="combo.jpg" alt="Portada de Amor Navideño" class="featured-img">
+      </div>
+      <div class="featured-info">
+        <span class="featured-badge">Nuevo Lanzamiento</span>
+        <h3>Amor Navideño</h3>
+        <p>En Claro Alto, la Navidad es mucho más que una celebración. Años atrás, un regreso inesperado devolvió la esperanza a un pueblo que la había perdido. Verónica ha sido testigo de esos cambios. Su vida está unida al pueblo, a las personas que ama y al recuerdo de quien le enseñó a creer en el futuro. Abrir su corazón a alguien más no está entre sus planes.</p>
+        <div class="buy-section">
+          <p>COMPRA</p>
+          <div class="buttons">
+            <a href="https://books2read.com/u/w8zjNZ" rel="noopener noreferrer" target="_blank">Ebook</a>
+            <a href="https://payhip.com/b/8zBmX" rel="noopener noreferrer" target="_blank">Audiolibro</a>
+            <a href="https://www.autoreseditores.com/libro/36549/raul-robles/amor-navideno.html" rel="noopener noreferrer" target="_blank">Impreso</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Oferta
